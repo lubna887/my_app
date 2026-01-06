@@ -1,0 +1,59 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:diwan",
+ "creation": "2025-10-19 06:11:43.380391",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "diwan",
+  "\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0627\u0631\u0633\u0627\u0644",
+  "\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0627\u0633\u062a\u0644\u0627\u0645",
+  "is_received"
+ ],
+ "fields": [
+  {
+   "fieldname": "diwan",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "\u0627\u0633\u0645 \u0627\u0644\u062c\u0647\u0629 ",
+   "options": "Diwan",
+   "unique": 1
+  },
+  {
+   "fieldname": "\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0627\u0631\u0633\u0627\u0644",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0627\u0631\u0633\u0627\u0644"
+  },
+  {
+   "fieldname": "\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0627\u0633\u062a\u0644\u0627\u0645",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0627\u0633\u062a\u0644\u0627\u0645"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_received",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "\u0647\u0644 \u062a\u0645 \u0627\u0644\u0627\u0633\u062a\u0644\u0627\u0645"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-06 05:00:56.233448",
+ "modified_by": "Administrator",
+ "module": "test",
+ "name": "Recipient Entities",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

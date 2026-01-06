@@ -1,0 +1,194 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "prompt",
+ "creation": "2025-10-19 05:54:38.117057",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_2ewy",
+  "inbox_num",
+  "received_date",
+  "incoming_from",
+  "diwan_type",
+  "completion_status",
+  "extension",
+  "mail_type",
+  "\u062f\u0631\u062c\u0629_\u0627\u0644\u0623\u0647\u0645\u064a\u0629",
+  "\u0635\u0641\u0629_\u0627\u0644\u0628\u0631\u064a\u062f",
+  "\u0627\u0644\u0645\u0648\u0636\u0648\u0639",
+  "\u0627\u0644\u0645\u062d\u062a\u0648\u0649",
+  "\u0627\u0644\u0645\u0631\u0641\u0642\u0627\u062a",
+  "amended_from",
+  "column_break_swee",
+  "recipient_authority",
+  "\u0627\u0644\u062c\u0647\u0629_\u0627\u0644\u0645\u062d\u0648\u0644_\u0627\u0644\u064a\u0647\u0627_\u062e\u0627\u0631\u062c\u064a\u0627",
+  "mail_typee",
+  "\u0645\u0644\u0627\u062d\u0638\u0627\u062a"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_2ewy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "inbox_num",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "\u0631\u0642\u0645 \u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0648\u0627\u0631\u062f ",
+   "unique": 1
+  },
+  {
+   "fieldname": "received_date",
+   "fieldtype": "Date",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0648\u0631\u0648\u062f "
+  },
+  {
+   "fieldname": "incoming_from",
+   "fieldtype": "Link",
+   "label": "\u0627\u0644\u062c\u0647\u0629 \u0627\u0644\u0648\u0627\u0631\u062f \u0645\u0646\u0647\u0627",
+   "options": "Diwan"
+  },
+  {
+   "fetch_from": "incoming_from.diwan_type",
+   "fieldname": "diwan_type",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "\u0646\u0648\u0639 \u0627\u0644\u062f\u064a\u0648\u0627\u0646 "
+  },
+  {
+   "fieldname": "completion_status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "\u0627\u0644\u062d\u0627\u0644\u0629",
+   "options": "\nDraft\nSent\nReceived",
+   "read_only": 1
+  },
+  {
+   "fieldname": "extension",
+   "fieldtype": "Autocomplete",
+   "label": "\u0627\u0644\u0644\u0627\u062d\u0642\u0629"
+  },
+  {
+   "fieldname": "mail_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "\u0646\u0648\u0639 \u0627\u0644\u0628\u0631\u064a\u062f",
+   "options": "Mail Type"
+  },
+  {
+   "fieldname": "\u062f\u0631\u062c\u0629_\u0627\u0644\u0623\u0647\u0645\u064a\u0629",
+   "fieldtype": "Select",
+   "label": "\u062f\u0631\u062c\u0629 \u0627\u0644\u0623\u0647\u0645\u064a\u0629",
+   "options": "\n\u0639\u0644\u064a\u0627\n\u0648\u0633\u0637\u0649\n\u0645\u0633\u062a\u0639\u062c\u0644\n\u0639\u0627\u062f\u064a"
+  },
+  {
+   "fieldname": "\u0635\u0641\u0629_\u0627\u0644\u0628\u0631\u064a\u062f",
+   "fieldtype": "Select",
+   "label": "\u0635\u0641\u0629 \u0627\u0644\u0628\u0631\u064a\u062f",
+   "options": "\u0639\u0627\u062f\u064a\n\u0633\u0631\u064a"
+  },
+  {
+   "fieldname": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639",
+   "fieldtype": "Data",
+   "label": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639"
+  },
+  {
+   "fieldname": "\u0627\u0644\u0645\u062d\u062a\u0648\u0649",
+   "fieldtype": "Small Text",
+   "label": "\u0627\u0644\u0645\u062d\u062a\u0648\u0649"
+  },
+  {
+   "fieldname": "\u0627\u0644\u0645\u0631\u0641\u0642\u0627\u062a",
+   "fieldtype": "Attach",
+   "label": "\u0627\u0644\u0645\u0631\u0641\u0642\u0627\u062a"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Inbox",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_swee",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "recipient_authority",
+   "fieldtype": "Table",
+   "label": "\u0627\u0644\u062c\u0647\u0629 \u0627\u0644\u0645\u062d\u0648\u0644 \u0627\u0644\u064a\u0647\u0627 \u062f\u0627\u062e\u0644\u064a\u0627 ",
+   "options": "Recipient Entities"
+  },
+  {
+   "fieldname": "\u0627\u0644\u062c\u0647\u0629_\u0627\u0644\u0645\u062d\u0648\u0644_\u0627\u0644\u064a\u0647\u0627_\u062e\u0627\u0631\u062c\u064a\u0627",
+   "fieldtype": "Table",
+   "label": " \u0627\u0644\u062c\u0647\u0629 \u0627\u0644\u0645\u062d\u0648\u0644 \u0627\u0644\u064a\u0647\u0627 \u062e\u0627\u0631\u062c\u064a\u0627 ",
+   "options": "External Entities"
+  },
+  {
+   "fieldname": "mail_typee",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0631\u062f",
+   "options": "\u0644\u064a\u0633 \u0644\u0647 \u0635\u0627\u062f\u0631\n\u0643\u062a\u0627\u0628 \u0635\u0627\u062f\u0631\n\u062d\u0627\u0634\u064a\u0629"
+  },
+  {
+   "fieldname": "\u0645\u0644\u0627\u062d\u0638\u0627\u062a",
+   "fieldtype": "Small Text",
+   "label": "\u0645\u0644\u0627\u062d\u0638\u0627\u062a"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-01-06 04:59:32.309154",
+ "modified_by": "Administrator",
+ "module": "test",
+ "name": "Inbox",
+ "naming_rule": "Set by user",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "it role",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
